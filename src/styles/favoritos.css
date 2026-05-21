@@ -1,0 +1,166 @@
+/* ========================= */
+/* SOLO FAVORITOS */
+/* ========================= */
+
+.favoritos-container{
+
+padding:30px;
+
+display:flex;
+
+justify-content:center;
+
+}
+
+
+.favoritos-card{
+
+width:100%;
+
+max-width:800px;
+
+padding:40px;
+
+border-radius:28px;
+
+background:
+linear-gradient(
+145deg,
+rgba(31,31,31,.95),
+rgba(48,48,48,.85)
+);
+
+border:
+1px solid rgba(255,255,255,.08);
+
+box-shadow:
+0 15px 40px rgba(
+0,
+0,
+0,
+.35
+);
+
+animation:
+favoritosFade .8s ease;
+
+}
+
+
+.favoritos-titulo{
+
+margin:0;
+
+font-size:35px;
+
+text-align:center;
+
+font-weight:700;
+
+background:
+linear-gradient(
+90deg,
+#ff6a88,
+#9d50ff
+);
+
+background-clip:text;
+
+-webkit-background-clip:text;
+
+color:transparent;
+
+-webkit-text-fill-color:
+transparent;
+
+}
+
+
+.favoritos-texto{
+
+margin-top:20px;
+
+text-align:center;
+
+font-size:17px;
+
+line-height:1.7;
+
+color:#d5d5d5;
+
+}
+
+
+@keyframes favoritosFade{
+
+from{
+
+opacity:0;
+
+transform:
+translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+}
+
+
+@media(max-width:600px){
+
+.favoritos-card{
+
+padding:30px;
+
+}
+
+}
+.favoritos-grid {
+  margin-top: 25px;
+  display: grid;
+  gap: 15px;
+}
+
+.favorito-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px;
+  border-radius: 16px;
+
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  transition: 0.3s;
+}
+
+.favorito-item:hover {
+  transform: translateY(-3px);
+  background: rgba(157,80,255,0.08);
+}
+
+.favorito-info h3 {
+  margin: 0;
+  font-size: 16px;
+  color: white;
+}
+
+.favorito-info p {
+  margin: 3px 0 0;
+  font-size: 13px;
+  color: #ccc;
+}
+
+audio {
+  width: 160px;
+}

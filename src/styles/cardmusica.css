@@ -1,0 +1,220 @@
+/* ========================= */
+/* SOLO CARD MUSICA */
+/* ========================= */
+
+.musica-card{
+
+overflow:hidden;
+
+border-radius:25px;
+
+background:
+linear-gradient(
+145deg,
+rgba(31,31,31,.95),
+rgba(48,48,48,.85)
+);
+
+border:
+1px solid rgba(255,255,255,.08);
+
+box-shadow:
+0 15px 40px rgba(
+0,
+0,
+0,
+.35
+);
+
+transition:.4s;
+
+animation:musicaFade .8s ease;
+
+}
+
+
+.musica-card:hover{
+
+transform:
+translateY(-8px);
+
+box-shadow:
+0 20px 50px rgba(
+157,
+80,
+255,
+.25
+);
+
+}
+
+
+.musica-img{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+display:block;
+
+}
+
+
+.musica-info{
+
+padding:20px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+
+.musica-titulo{
+
+margin:0;
+
+font-size:22px;
+
+font-weight:700;
+
+color:white;
+
+}
+
+
+/* botón */
+
+.musica-btn{
+
+padding:14px;
+
+border:none;
+
+border-radius:14px;
+
+cursor:pointer;
+
+font-size:15px;
+
+font-weight:700;
+
+color:white;
+
+background:
+linear-gradient(
+135deg,
+#8e2de2,
+#4a00e0
+);
+
+transition:.3s;
+
+box-shadow:
+0 8px 20px rgba(
+74,
+0,
+224,
+.35
+);
+
+}
+
+
+.musica-btn:hover{
+
+transform:
+translateY(-3px);
+
+box-shadow:
+0 14px 30px rgba(
+74,
+0,
+224,
+.7
+);
+
+}
+
+
+.musica-btn:active{
+
+transform:
+scale(.97);
+
+}
+
+
+@keyframes musicaFade{
+
+from{
+
+opacity:0;
+
+transform:
+translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+}
+.musica-buttons {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* BOTÓN LIKE ❤️ */
+.musica-fav {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+
+  border: 1px solid rgba(255, 0, 80, 0.4);
+
+  background: rgba(255, 0, 80, 0.08);
+
+  color: #ff2d55;
+
+  font-size: 18px;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.3s;
+
+  box-shadow: 0 8px 20px rgba(255, 0, 80, 0.15);
+}
+
+.musica-fav:hover {
+  transform: translateY(-3px) scale(1.05);
+
+  background: rgba(255, 0, 80, 0.2);
+
+  box-shadow: 0 14px 30px rgba(255, 0, 80, 0.35);
+}
+
+.musica-fav:active {
+  transform: scale(0.95);
+}
+.musica-fav:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
